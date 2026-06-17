@@ -1,0 +1,11 @@
+<h1>Edit Profile</h1>
+<input
+    type = "text"
+    placeholder="Enter your name"
+    [(ngModel)]="fullname"
+>
+<hr>
+<div>
+    <h1>User profile live update</h1>
+    <p>Name : {{ fullname || 'Not specified' }}</p>
+</div>

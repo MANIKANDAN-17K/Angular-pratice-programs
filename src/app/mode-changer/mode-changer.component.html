@@ -1,0 +1,13 @@
+<button (click) = "toggleVisibility()">
+    {{ isVisible ? 'Hide': 'Show' }} Content
+</button>
+
+<div *ngIf = "isVisible">
+    <p>This is the content that can be toggled!</p>
+</div>
+<div class = "container" [class.dark] = "isDarkMode">
+    <button (click) = "toggleMode()">
+        {{ isDarkMode ? "light" : "dark" }} Mode
+    </button>
+    <p>This is the content that can be toggled!</p>
+</div>
