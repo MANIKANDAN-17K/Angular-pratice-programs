@@ -8,6 +8,12 @@ import { ArrayOfObjectComponent } from './array-of-object/array-of-object.compon
 import { ModeChangerComponent } from './mode-changer/mode-changer.component';
 import { UserProfileComponent } from './user-profile/user-profile.component';
 import { FormsModule } from '@angular/forms';
+import { CounterComponent } from './counter/counter.component';
+import { StudentDashboardComponent } from './ParentChildCommunication/student-dashboard/student-dashboard.component';
+import { StudentCardComponent } from './ParentChildCommunication/student-card/student-card.component';
+import { ShoppingCartComponent } from './ChildParentCommunication/shopping-cart/shopping-cart.component';
+import { ProductCartComponent } from './ChildParentCommunication/product-cart/product-cart.component';
+import { TaskListComponent } from './task-list/task-list.component';
 
 @NgModule({
   declarations: [
@@ -15,7 +21,13 @@ import { FormsModule } from '@angular/forms';
     StaticList01Component,
     ArrayOfObjectComponent,
     ModeChangerComponent,
-    UserProfileComponent
+    UserProfileComponent,
+    CounterComponent,
+    StudentDashboardComponent,
+    StudentCardComponent,
+    ShoppingCartComponent,
+    ProductCartComponent,
+    TaskListComponent
   ],
   imports: [
     BrowserModule,
