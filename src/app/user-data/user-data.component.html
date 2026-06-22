@@ -1,0 +1,7 @@
+<h1>User Data</h1>
+<h1 *ngIf = "loading">loading...</h1>
+<div *ngIf = "!loading">
+    <p *ngFor = "let user of users">
+        {{user.name}} - {{user.email}} - {{user.phone}}
+    </p>
+</div>

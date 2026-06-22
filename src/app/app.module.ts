@@ -1,5 +1,6 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { HttpClientModule } from '@angular/common/http';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
@@ -14,6 +15,8 @@ import { StudentCardComponent } from './ParentChildCommunication/student-card/st
 import { ShoppingCartComponent } from './ChildParentCommunication/shopping-cart/shopping-cart.component';
 import { ProductCartComponent } from './ChildParentCommunication/product-cart/product-cart.component';
 import { TaskListComponent } from './task-list/task-list.component';
+import { ContactFormComponent } from './contact-form/contact-form.component';
+import { UserDataComponent } from './user-data/user-data.component';
 
 @NgModule({
   declarations: [
@@ -27,12 +30,15 @@ import { TaskListComponent } from './task-list/task-list.component';
     StudentCardComponent,
     ShoppingCartComponent,
     ProductCartComponent,
-    TaskListComponent
+    TaskListComponent,
+    ContactFormComponent,
+    UserDataComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
-    FormsModule
+    FormsModule,
+    HttpClientModule
   ],
   providers: [],
   bootstrap: [AppComponent]
