@@ -1,0 +1,20 @@
+<button 
+    (click)="isOpen()"
+>Open Dialog</button>
+
+<div 
+    *ngIf="modelState"
+    class="dialog"
+    (click)="isClose()">
+    <div 
+        class="modal"
+        (click)="$event.stopPropagation()"
+    >
+    <h1>welcome to the dialog!</h1>
+    <button 
+        (click)="isClose()"
+    >Close</button>
+
+    </div>
+
+</div>

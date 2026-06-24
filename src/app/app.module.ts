@@ -17,6 +17,10 @@ import { ProductCartComponent } from './ChildParentCommunication/product-cart/pr
 import { TaskListComponent } from './task-list/task-list.component';
 import { ContactFormComponent } from './contact-form/contact-form.component';
 import { UserDataComponent } from './user-data/user-data.component';
+import { SearchBarComponent } from './search-bar/search-bar.component';
+import { CardComponent } from './card/card.component';
+import { TabNaviComponent } from './tab-navi/tab-navi.component';
+import { DialogComponent } from './dialog/dialog.component';
 
 @NgModule({
   declarations: [
@@ -32,7 +36,11 @@ import { UserDataComponent } from './user-data/user-data.component';
     ProductCartComponent,
     TaskListComponent,
     ContactFormComponent,
-    UserDataComponent
+    UserDataComponent,
+    SearchBarComponent,
+    CardComponent,
+    TabNaviComponent,
+    DialogComponent
   ],
   imports: [
     BrowserModule,

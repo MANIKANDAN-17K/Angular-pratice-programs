@@ -1,0 +1,15 @@
+.tab{
+    margin-bottom: 20px;
+}
+button{
+    padding: 10px 20px;
+    margin-right: 10px;
+}
+.active{
+    background-color: #007bff;
+    color: white;
+}
+.content{
+    border: 1px solid #007bff;
+    padding: 20px;
+}

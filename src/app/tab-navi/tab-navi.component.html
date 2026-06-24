@@ -1,0 +1,28 @@
+<div class="tab">
+    <button (click)="setActiveTab('Home')"
+    [class.active]="activeTab === 'Home'">
+        Home
+    </button>
+    <button (click)="setActiveTab('Profile')"
+    [class.active]="activeTab === 'Profile'">
+        Profile
+    </button>
+    <button (click)="setActiveTab('Settings')"
+    [class.active]="activeTab === 'Settings'">
+        Settings
+    </button>
+</div>
+<div class="content">
+    <div *ngIf="activeTab === 'Home'">
+        <h2>Home</h2>
+        <p>Welcome to the Home tab!</p>
+    </div>
+     <div *ngIf="activeTab === 'Profile'">
+        <h2>Profile</h2>
+        <p>Welcome to the Profile tab!</p>
+    </div>
+     <div *ngIf="activeTab === 'Settings'">
+        <h2>Settings</h2>
+        <p>Welcome to the Settings tab!</p>
+    </div>
+</div>

@@ -1,0 +1,9 @@
+<app-card [productName] = "product"></app-card>
+<h1>Search Bar</h1>
+<input type = "text"
+        placeholder="search product"
+        value = searchString;
+        [(ngModel)] = "searchString"
+        >
+
+        <app-card [productName] = "filteredProducts"></app-card>
